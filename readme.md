@@ -17,7 +17,7 @@ SDK, you can keep te footprint of the lambda build is small as possible.
 
 ### Sychronous
 
-The `invoke` method calls the lambda function synchronously. This means that it will wait untill the called lambda function
+The `invoke` method calls the lambda function synchronously. This means that it will wait until the called lambda function
 returns a result or fails.
 
 ```js
